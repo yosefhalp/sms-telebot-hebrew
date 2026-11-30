@@ -539,6 +539,11 @@ class AppLocalizationsDe extends AppLocalizations {
       'Die Aktion konnte nicht ausgeführt werden.';
 
   @override
+  String error_unknownProvider(Object provider) {
+    return 'Unknown provider: $provider';
+  }
+
+  @override
   String get error_secretsError =>
       'Kein Zugriff auf den sicheren Speicher. Versuchen Sie es erneut. Wenn der Fehler bestehen bleibt, starten Sie die App neu und prüfen Sie Passwörter/Tokens in den Weiterleitungsregeln.';
 

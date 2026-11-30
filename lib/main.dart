@@ -10,6 +10,7 @@ import 'pages/messages_page.dart';
 import 'pages/rules_page.dart';
 import 'pages/settings_page.dart';
 import 'pages/help_page.dart';
+import 'widgets/yosef_credit.dart';
 
 void main() {
   WidgetsFlutterBinding.ensureInitialized();
@@ -56,7 +57,9 @@ class App extends StatelessWidget {
         home: const AppView(),
         debugShowCheckedModeBanner: false,
         localizationsDelegates: AppLocalizations.localizationsDelegates,
-        supportedLocales: AppLocalizations.supportedLocales,
+        // בחבילה הפרטית השפה קבועה לעברית, ללא תלות בשפת הטלפון.
+        locale: const Locale('he'),
+        supportedLocales: const [Locale('he')],
       )
     );
   }
@@ -136,7 +139,16 @@ class _AppViewState extends State<AppView> {
       ),
       body:
         <Widget>[
-          const MessagesPage(),
+          const Column(
+            children: [
+              Padding(
+                padding: EdgeInsets.fromLTRB(16, 12, 16, 0),
+                child: YosefCredit(compact: true),
+              ),
+              SetupGuideButton(),
+              Expanded(child: MessagesPage()),
+            ],
+          ),
           const RulesMainPage(),
           const SettingsPage(),
         ][currentPageIndex],

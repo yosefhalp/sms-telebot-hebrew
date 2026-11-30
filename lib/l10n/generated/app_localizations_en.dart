@@ -532,6 +532,11 @@ class AppLocalizationsEn extends AppLocalizations {
   String get error_unexpectedError => 'Couldn\'t complete the action.';
 
   @override
+  String error_unknownProvider(Object provider) {
+    return 'Unknown provider: $provider';
+  }
+
+  @override
   String get error_secretsError =>
       'Unable to access secure storage. Try again. If the error persists, restart the app and check passwords/tokens in the forwarding rules.';
 

@@ -538,6 +538,11 @@ class AppLocalizationsFr extends AppLocalizations {
   String get error_unexpectedError => 'Impossible d\'exécuter l\'action.';
 
   @override
+  String error_unknownProvider(Object provider) {
+    return 'Unknown provider: $provider';
+  }
+
+  @override
   String get error_secretsError =>
       'Impossible d\'accéder au stockage sécurisé. Réessayez. Si l\'erreur persiste, redémarrez l\'application et vérifiez les mots de passe/tokens dans les règles de transfert.';
 

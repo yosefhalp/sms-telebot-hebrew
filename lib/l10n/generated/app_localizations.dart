@@ -9,6 +9,7 @@ import 'app_localizations_de.dart';
 import 'app_localizations_en.dart';
 import 'app_localizations_es.dart';
 import 'app_localizations_fr.dart';
+import 'app_localizations_he.dart';
 import 'app_localizations_hi.dart';
 import 'app_localizations_ja.dart';
 import 'app_localizations_pt.dart';
@@ -105,6 +106,7 @@ abstract class AppLocalizations {
     Locale('en'),
     Locale('es'),
     Locale('fr'),
+    Locale('he'),
     Locale('hi'),
     Locale('ja'),
     Locale('pt'),
@@ -1048,6 +1050,12 @@ abstract class AppLocalizations {
   /// **'Couldn\'t complete the action.'**
   String get error_unexpectedError;
 
+  /// No description provided for @error_unknownProvider.
+  ///
+  /// In en, this message translates to:
+  /// **'Unknown provider: {provider}'**
+  String error_unknownProvider(Object provider);
+
   /// No description provided for @error_secretsError.
   ///
   /// In en, this message translates to:
@@ -1082,6 +1090,7 @@ class _AppLocalizationsDelegate
     'en',
     'es',
     'fr',
+    'he',
     'hi',
     'ja',
     'pt',
@@ -1104,6 +1113,8 @@ AppLocalizations lookupAppLocalizations(Locale locale) {
       return AppLocalizationsEs();
     case 'fr':
       return AppLocalizationsFr();
+    case 'he':
+      return AppLocalizationsHe();
     case 'hi':
       return AppLocalizationsHi();
     case 'ja':

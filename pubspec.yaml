@@ -27,5 +27,7 @@ dev_dependencies:
 flutter:
   uses-material-design: true
   generate: true
+  assets:
+    - assets/yosef_logo.webp
 
 # https://docs.flutter.dev/tools/pubspec

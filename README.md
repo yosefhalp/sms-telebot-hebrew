@@ -1,79 +1,75 @@
-# :outbox_tray: SMS Telebot
+# SMS Telebot בעברית
 
-[![Get It on](https://img.shields.io/badge/IzzyOnDroid-00d3ff?style=flat&logo=android&label=Get%20It%20on&logoColor=white&labelColor=589606)](https://apt.izzysoft.de/packages/com.teslor.sms_telebot)
-[![Privacy Policy](https://img.shields.io/badge/Privacy%20Policy-589606)](./PRIVACY_POLICY.md)
+מהדורת Android בעברית של [SMS Telebot](https://github.com/teslor/sms-telebot), אפליקציה שמעבירה אירועים מהטלפון ליעד שבוחרים. הממשק מוצג מימין לשמאל, וכולל מדריך חיבור בעברית שאפשר לפתוח מהמסך הראשי, מההגדרות או ממסך העזרה.
 
-SMS Telebot is an Android app that automatically forwards incoming SMS, calls, push notifications, low battery alerts, and charger connection status changes to Telegram bots, ntfy topics, SMTP email addresses, or phone numbers via SMS.
+**המהדורה העברית הוכנה במלואה על ידי [יוסף אפליקציות](https://t.me/Yosef_Apk).** האפליקציה המקורית נוצרה על ידי Pavel D. ‏(teslor).
 
-## :star: Features
+## הורדה והתקנה
 
-* **Flexible Forwarding Rules**: Create as many forwarding rules as you need and route events to a Telegram bot, an ntfy server, an SMTP server, or a phone number (via SMS). You can add multiple destinations!
+**גרסה זמינה: 0.8.4-he.3** (קוד גרסה 36). [הורדת ה־APK החתום וחבילת המקור מ־Gofile](https://gofile.io/d/0bL3htML).
 
-* **Event Selection**: Choose exactly what to forward: incoming SMS or calls, pushes, low battery alerts, or charger connection updates.
+1. פתחו את קישור ההורדה בטלפון Android ובחרו ב־`SMS-Telebot-Hebrew-0.8.4-he.3.apk`.
+2. פתחו את הקובץ שהורדתם. אם Android מבקש לאפשר התקנה מהדפדפן או ממנהל הקבצים, בדקו שמדובר בקובץ ובמקור הנכונים ופעלו לפי מסך המערכת.
+3. אם כבר מותקנת אחת המהדורות העבריות החתומות הקודמות, בחרו **עדכון**. מזהה החבילה ותעודת החתימה זהים, ולכן אפשר לשדרג בלי להסיר את המהדורה העברית. האפליקציה המקורית של teslor היא התקנה נפרדת.
+4. פתחו את האפליקציה ולחצו **מדריך חיבור צעד אחר צעד**.
 
-* **Custom Filters**: Set up filters based on sender or message text inside each rule to control which events are forwarded. Support for regular expressions is included.
+| פריט | ערך |
+| --- | --- |
+| מזהה חבילה | `com.teslor.sms_telebot.hebrew` |
+| גרסת Android מינימלית | Android 6.0 ‏(API 23) |
+| מעבדים בקובץ ההתקנה | `arm64-v8a` ו־`x86_64` |
+| SHA-256 של ה־APK | `0de631a164fcf02b65cbfd59992d650f34ee9b6d12468d7eaac35edfe720eab7` |
 
-* **Customizable Message Formats**: Customize forwarded message titles and content for each event type and destination.
+## מה אפשר לחבר
 
-* **Always-on Background Mode**: Keep monitoring active with a persistent notification for maximum delivery reliability on stricter Android builds.
+במסך **הגדרות** בוחרים אילו אירועים להעביר, למשל הודעות SMS נכנסות, שיחות, התראות מאפליקציות, סוללה חלשה או חיבור מטען. במסך **כללים** מוסיפים יעד, בודקים שהחיבור עובד, שומרים ומפעילים את הכלל. אחרי כן חוזרים למסך הראשי ולוחצים **התחלה**. אפשר להגדיר מסננים לפי שולח ותוכן לכל כלל.
 
-* **Auto Retry**: If forwarding fails because of temporary issues (like no internet), the app automatically retries in the background.
+| יעד | מה מכינים |
+| --- | --- |
+| Telegram | יוצרים בוט עם BotFather, פותחים שיחה עם הבוט ומעתיקים את האסימון לשדה המתאים. |
+| Gmail באמצעות SMTP | נכנסים לחשבון Google שממנו שולחים, מפעילים אימות דו־שלבי ויוצרים סיסמה לאפליקציה. הכלל משתמש ב־`smtp.gmail.com`, בפרוטוקול STARTTLS וביציאה 587. במדריך שבתוך האפליקציה מופיע הסבר לכל מסך ושדה. |
+| ספק SMTP אחר | משתמשים בכתובת השרת, היציאה ושיטת ההתחברות שקיבלתם מהספק. |
+| ntfy | נרשמים לנושא בשרת הרצוי ומזינים בכלל את אותו שרת ואותו נושא. לנושא מוגן משתמשים באסימון מורשה. |
+| SMS | בוחרים מספר יעד בפורמט בינלאומי ומאשרים הרשאת שליחה כשהאפליקציה מבקשת. בדיקת כלל SMS שולחת הודעה בפועל ועשויה להיות כרוכה בחיוב לפי חבילת הסלולר. |
 
-* **Secure Storage**: Passwords and tokens are stored in encrypted form for better security.
+אם הבדיקה הצליחה ואירוע חדש עדיין לא מגיע, בדקו שהאירוע סומן ונשמר, שהכלל מופעל, שהמעקב התחיל ושמסנני הכלל מאפשרים את האירוע. השתמשו בהודעת ניסיון ללא מידע אישי. האפליקציה מבקשת הרשאות לפי התכונות שמפעילים. יעדי ההעברה מקבלים את הנתונים שהוגדרו בכללים, ולכן יש לבחור יעדים שאתם שולטים בהם.
 
-## :hammer_and_wrench: Getting Started
+## בנייה מקוד המקור
 
-* **Set Up Telegram**: If you do not have a bot yet, create one with [@BotFather](https://t.me/BotFather) (quick and free), then open a chat with your bot and send any message so the app can fetch chat ID automatically.
+הבסיס הוא [v0.8.4 של הפרויקט המקורי](https://github.com/teslor/sms-telebot/tree/18c151445d16fbdc75369cd05e5639c42003bbc5). דרושים Flutter **3.32.8**, ‏JDK **17**, ‏Python **3.11** ומעלה, Android SDK ‏34 ו־35, Build Tools ‏35.0.0, ‏NDK ‏28.2.13676358 ו־CMake ‏3.22.1.
 
-* **Set Up ntfy**: Pick a topic name on any ntfy server (e.g., ntfy.sh or your own instance). To ensure privacy, use a long, random string so that no one else can subscribe to your topic.
+```sh
+git clone https://github.com/yosefhalp/sms-telebot-hebrew.git
+cd sms-telebot-hebrew
+flutter pub get --enforce-lockfile
+flutter gen-l10n
+python tools/escape_generated_bidi.py
+python tools/verify_hebrew.py
+flutter analyze --no-pub
+```
 
-* **Set Up SMTP**: Use any SMTP-enabled email account (for example Gmail). A dedicated mailbox is recommended, and in most cases you will need an app password from your email account security settings.
+לגרסת התקנה חתומה, הגדירו מפתח מקומי באמצעות `android/key.properties`. הקובץ קורא את הערכים `storeFile`,‏ `storePassword`,‏ `keyAlias` ו־`keyPassword`. ב־`storeFile` אפשר להשתמש בנתיב מוחלט עם לוכסנים קדמיים. מפתח חדש מתאים להתקנה מקומית נפרדת או נקייה. כדי לעדכן את המהדורה החתומה שפורסמה נדרשת אותה חתימה.
 
-* **Choose Events**: In the app settings, pick the events you want to forward, grant required permissions, and save your changes.
+```sh
+flutter build apk --release --no-pub --target-platform android-arm64,android-x64 --build-name 0.8.4-he.3 --build-number 36
+```
 
-* **Create Forwarding Rules**: Create one or more forwarding rules by selecting a destination (Telegram, ntfy, SMTP, or SMS). Test each configuration, save it, and then enable it from the rules list.
+ב־Windows אפשר להריץ את כל שלבי הבנייה והאימות עם הסקריפט המצורף:
 
-* **Start Forwarding**: All set! Tap 'Start' to begin forwarding your messages and events.
+```powershell
+.\tools\build_hebrew.ps1 -FlutterSdk C:\path\to\flutter -JavaHome C:\path\to\jdk17 -AndroidSdk C:\path\to\Android\Sdk
+```
 
-* **Customize Format (advanced)**: Replace the default format for forwarded messages with your own! The [`templates`](templates) folder contains ready-to-use examples. Download and edit any template. See the format description in the [`basic template`](templates/message_basic.jsonc). Then copy its contents and just paste them into the app.
+ה־APK יופיע ב־`build/app/outputs/flutter-apk/app-release.apk`. תהליך הבנייה הידני הוא זה ששימש לגרסה העברית. תהליך הפרסום המקורי ב־GitHub Actions נשמר כחלק מקוד המקור ודורש הגדרת סודות חתימה משלו.
 
-## :mag: Using Filters
+## בדיקות ושינויים
 
-You can establish filters to control which messages are forwarded based on the sender or the message text. Filters can be set to trigger when the sender's number or name, or the message content, contains specific characters.
+בגרסה 0.8.4-he.3 נבדקו שלמות התרגום, ניתוח Flutter, חתימה, הרשאות, מעבדים ויישור ספריות ל־16KB. בדיקות הממשק של Flutter אימתו שהבאנר במסך הראשי נמוך יותר באותו רוחב ושפרק סיסמת האפליקציה כולל קישור לדף הרשמי של Google. ה־APK הזה לא הופעל ב־Android, ולא בוצע אימות מול חשבון Gmail אמיתי.
 
-* **Whitelist Mode**: Messages will be forwarded if they match at least one filter.
+- [רשימת השינויים של המהדורה העברית](HEBREW_BUILD_NOTICE.md)
+- [מדיניות הפרטיות של הפרויקט המקורי](PRIVACY_POLICY.md)
+- [קוד המקור והיסטוריית הפרויקט המקורי](https://github.com/teslor/sms-telebot)
 
-* **Blacklist Mode**: Messages will not be forwarded if they match any filter.
+## רישיון
 
-To verify if a specific message will be forwarded, simply enter the sender and/or message in the provided fields and check the results.
-
-## :memo: Important Notes
-
-* **OS Variations**: Android vendors apply background limits and security policies differently, so behavior may vary across devices and OS versions.
-
-* **Battery Optimization**: The app runs in the background, which may cause the system to restrict its functionality to conserve battery. To avoid this, consider disabling battery optimization for the app in your device settings.
-
-* **System Events**: If you rely on low battery or charger connection alerts, always-on background mode is highly recommended because these notifications depend on system events.
-
-* **Permissions**: All permissions are requested on-demand, strictly when you enable a specific feature that requires them (e.g., enabling SMS forwarding will prompt for SMS access).
-
-* **Security & Transparency**: Because the app automates SMS and event forwarding, some security scanners or Play Protect might trigger a false positive, incorrectly identifying the app as a potential threat. The app is entirely open-source, contains zero trackers or hidden servers, and routes data strictly to user-configured destinations. For full details, see the [Privacy Policy](PRIVACY_POLICY.md) and [Security Policy](SECURITY.md).
-
-* **Chinese Firmwares**: On firmwares with aggressive background management (often found on some Chinese-brand devices), enabling always-on background mode is recommended for reliable delivery. It keeps the app running as a foreground service with a persistent notification, making it much less likely that the system silently pauses monitoring.
-
-* **Verification Codes**: On Huawei EMUI or Xiaomi MIUI, you may need to turn off Verification Code Protection to forward SMS with verification codes, but be aware that doing so can pose a security risk.
-
-## Support
-
-If you find SMS Telebot useful, any [support](DONATE.md) is much appreciated. Your contributions help maintain the app and develop new features.
-
-## License
-
-Copyright (c) 2025-2026 Pavel D. (teslor)
-
-This project is licensed under the **GNU Affero General Public License v3.0 (AGPL-3.0)**.  
-See the [LICENSE](LICENSE) file for the full text.
-
-### Commercial Use & Customization
-
-If you represent a company and wish to use **SMS Telebot** in a closed-source commercial environment without AGPL restrictions, or if you need a **White-Label build**, please contact me for a **Commercial License**.
+הפרויקט מופץ לפי [GNU Affero General Public License, גרסה 3](LICENSE). קוד המקור, היסטוריית השינויים והייחוס ליוצר המקורי נשמרו במאגר זה.

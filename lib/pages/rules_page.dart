@@ -260,8 +260,8 @@ class RuleCard extends StatelessWidget {
         },
         child: Container(
           decoration: BoxDecoration(
-            border: Border(
-              left: BorderSide(
+            border: BorderDirectional(
+              start: BorderSide(
                 color: priorityColor,
                 width: 5,
               ),

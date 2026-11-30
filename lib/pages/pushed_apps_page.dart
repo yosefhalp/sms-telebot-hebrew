@@ -193,7 +193,7 @@ class _PushedAppsPageState extends State<PushedAppsPage> {
                         pkg, style: TextStyle(fontSize: 12, color: theme.colorScheme.onSurfaceVariant),
                         maxLines: 1, overflow: TextOverflow.ellipsis,
                       ),
-                      contentPadding: const EdgeInsets.fromLTRB(20, 0, 16, 0),
+                      contentPadding: const EdgeInsetsDirectional.fromSTEB(20, 0, 16, 0),
                       value: isSelected,
                       onChanged: (value) => _onToggleApp(pkg, value),
                     );

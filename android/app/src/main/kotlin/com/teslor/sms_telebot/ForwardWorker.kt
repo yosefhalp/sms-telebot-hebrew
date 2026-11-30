@@ -182,7 +182,7 @@ class ForwardWorker(
         val builder = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
             val channel = NotificationChannel(
                 channelId,
-                "SMS Telebot worker",
+                applicationContext.getString(R.string.worker_channel),
                 NotificationManager.IMPORTANCE_LOW
             )
             manager.createNotificationChannel(channel)

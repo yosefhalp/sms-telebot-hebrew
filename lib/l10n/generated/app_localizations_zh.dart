@@ -499,6 +499,11 @@ class AppLocalizationsZh extends AppLocalizations {
   String get error_unexpectedError => '无法完成该操作。';
 
   @override
+  String error_unknownProvider(Object provider) {
+    return 'Unknown provider: $provider';
+  }
+
+  @override
   String get error_secretsError =>
       '无法访问安全存储。请重试。如果问题仍然存在，请重启应用，并检查转发规则中的密码/令牌。';
 

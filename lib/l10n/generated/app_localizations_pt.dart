@@ -534,6 +534,11 @@ class AppLocalizationsPt extends AppLocalizations {
   String get error_unexpectedError => 'Não foi possível concluir a ação.';
 
   @override
+  String error_unknownProvider(Object provider) {
+    return 'Unknown provider: $provider';
+  }
+
+  @override
   String get error_secretsError =>
       'Não foi possível acessar o armazenamento seguro. Tente novamente. Se o erro persistir, reinicie o app e verifique as senhas/tokens nas regras de encaminhamento.';
 

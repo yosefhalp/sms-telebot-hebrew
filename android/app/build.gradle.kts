@@ -44,7 +44,14 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.teslor.sms_telebot"
+        // מזהה נפרד מאפשר התקנה לצד המקור ללא מחיקת ההגדרות הקיימות.
+        applicationId = "com.teslor.sms_telebot.hebrew"
+        resourceConfigurations += setOf("he")
+        // ספריות עזר של תלויות מוגבלות לאותן ארכיטקטורות של Flutter.
+        ndk {
+            abiFilters.clear()
+            abiFilters += listOf("arm64-v8a", "x86_64")
+        }
         minSdk = 23
         targetSdk = flutter.targetSdkVersion
         versionCode = flutter.versionCode

@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../widgets/yosef_credit.dart';
 import '../l10n/generated/app_localizations.dart';
 import '../constants.dart';
 import '../service.dart';
@@ -125,6 +126,10 @@ class _HelpPageState extends State<HelpPage> {
               ),
             ),
             Text(l10n.help_appInfo),
+            const SetupGuideButton(),
+            const SizedBox(height: 8),
+            const Text('האפליקציה המקורית נוצרה על ידי Pavel D. (teslor), ברישיון AGPL.'),
+            const Text('המהדורה העברית הוכנה במלואה על ידי יוסף אפליקציות.'),
             const SizedBox(height: 10),
 
             Text(l10n.help_info, style: sectionTitleStyle),

@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import 'package:intl/intl.dart';
+import 'package:intl/intl.dart' show DateFormat;
 import '../../extensions/build_context_x.dart';
 import '../l10n/generated/app_localizations.dart';
 import '../styles.dart';
@@ -157,14 +157,14 @@ class _MessagesPageState extends State<MessagesPage> {
                   children: [
                     Icon(Icons.arrow_downward_rounded, size: 12, color: theme.colorScheme.primary, applyTextScaling: true),
                     const SizedBox(width: 4),
-                    Text(receivedDate, style: textStyleMuted),
+                    Text(receivedDate, textDirection: TextDirection.ltr, style: textStyleMuted),
                   ],
                 ),
                 if (status != _statusReceived)
                   Row(
                     children: [
                       if (activityDate != null) ...[
-                        Text(activityDate, style: textStyleMuted),
+                        Text(activityDate, textDirection: TextDirection.ltr, style: textStyleMuted),
                         const SizedBox(width: 4),
                       ],
                       Icon(statusVisual.icon, size: 12, color: statusVisual.color, applyTextScaling: true),

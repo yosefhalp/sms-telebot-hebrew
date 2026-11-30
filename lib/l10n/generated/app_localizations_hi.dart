@@ -533,6 +533,11 @@ class AppLocalizationsHi extends AppLocalizations {
   String get error_unexpectedError => 'कार्रवाई पूरी नहीं हो सकी।';
 
   @override
+  String error_unknownProvider(Object provider) {
+    return 'Unknown provider: $provider';
+  }
+
+  @override
   String get error_secretsError =>
       'सुरक्षित स्टोरेज तक पहुंच नहीं हो सकी। फिर से प्रयास करें। यदि त्रुटि बनी रहती है, तो ऐप को पुनः शुरू करें और फ़ॉरवर्डिंग नियमों में पासवर्ड/टोकन जांचें।';
 

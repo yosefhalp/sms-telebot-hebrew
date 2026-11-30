@@ -161,6 +161,8 @@
   "error_tbot_uninitialized": "Unable to get chat ID. Start a conversation with your bot in Telegram and try again.",
   "error_unauthorized": "Access error. Check your credentials.",
   "error_unexpectedError": "Couldn't complete the action.",
+  "error_unknownProvider": "Unknown provider: {provider}",
+  "@error_unknownProvider": {"placeholders": {"provider": {}}},
   "error_secretsError": "Unable to access secure storage. Try again. If the error persists, restart the app and check passwords/tokens in the forwarding rules.",
   "warn_secretsRecovered": "Secure storage was recovered after a crash, saved passwords/tokens may have been deleted. Check the forwarding rules and enter the data again.",
   "warn_permissionsRequired": "To start monitoring, grant the required permissions."

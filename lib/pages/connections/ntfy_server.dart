@@ -178,6 +178,7 @@ class _NtfyServerConnectionState extends State<NtfyServerConnection> {
         children: [
           TextField(
             controller: _topicController,
+            textDirection: TextDirection.ltr,
             obscureText: !_isTopicVisible,
             decoration: CustomStyle.compactInput(
               labelText: l10n.ntfy_topic,
@@ -213,6 +214,7 @@ class _NtfyServerConnectionState extends State<NtfyServerConnection> {
           const SizedBox(height: 16),
           TextField(
             controller: _tokenController,
+            textDirection: TextDirection.ltr,
             obscureText: !_isTokenVisible,
             decoration: CustomStyle.compactInput(
               labelText: l10n.ntfy_token,
@@ -231,6 +233,7 @@ class _NtfyServerConnectionState extends State<NtfyServerConnection> {
           const SizedBox(height: 16),
           TextField(
             controller: _serverUrlController,
+            textDirection: TextDirection.ltr,
             keyboardType: TextInputType.url,
             decoration: CustomStyle.compactInput(
               labelText: l10n.ntfy_server,

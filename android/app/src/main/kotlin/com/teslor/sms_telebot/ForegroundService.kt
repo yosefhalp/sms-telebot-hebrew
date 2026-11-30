@@ -65,7 +65,7 @@ class ForegroundService : Service() {
 
         val channel = NotificationChannel(
             CHANNEL_ID,
-            "Background service",
+            getString(R.string.background_channel),
             NotificationManager.IMPORTANCE_LOW
         ).apply {
             setShowBadge(false)

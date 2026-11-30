@@ -533,6 +533,11 @@ class AppLocalizationsRu extends AppLocalizations {
   String get error_unexpectedError => 'Не удалось выполнить действие.';
 
   @override
+  String error_unknownProvider(Object provider) {
+    return 'Unknown provider: $provider';
+  }
+
+  @override
   String get error_secretsError =>
       'Не удалось получить доступ к защищённому хранилищу. Попробуйте ещё раз. Если ошибка повторяется, перезапустите приложение и проверьте пароли/токены в правилах.';
 

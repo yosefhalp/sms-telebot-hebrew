@@ -136,6 +136,7 @@ class _SmsGatewayConnectionState extends State<SmsGatewayConnection> {
         children: [
           TextField(
             controller: _numberController,
+            textDirection: TextDirection.ltr,
             keyboardType: TextInputType.phone,
             inputFormatters: [
               TextInputFormatter.withFunction((oldValue, newValue) {

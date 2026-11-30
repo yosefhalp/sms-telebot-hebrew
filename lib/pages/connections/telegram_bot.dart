@@ -176,6 +176,7 @@ class _TelegramBotConnectionState extends State<TelegramBotConnection> {
         children:[
           TextField(
             controller: _tokenController,
+            textDirection: TextDirection.ltr,
             obscureText: !_isTokenVisible,
             decoration: CustomStyle.compactInput(
               labelText: l10n.tbot_token,
@@ -192,6 +193,7 @@ class _TelegramBotConnectionState extends State<TelegramBotConnection> {
           const SizedBox(height: 16),
           TextField(
             controller: _chatIdController,
+            textDirection: TextDirection.ltr,
             decoration: CustomStyle.compactInput(
               labelText: l10n.tbot_chatId,
               helperText: l10n.tbot_chatIdInfo,
@@ -203,6 +205,7 @@ class _TelegramBotConnectionState extends State<TelegramBotConnection> {
           const SizedBox(height: 16),
           TextField(
             controller: _apiUrlController,
+            textDirection: TextDirection.ltr,
             keyboardType: TextInputType.url,
             decoration: CustomStyle.compactInput(
               labelText: l10n.tbot_server,

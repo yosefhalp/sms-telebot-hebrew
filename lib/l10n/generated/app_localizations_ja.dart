@@ -516,6 +516,11 @@ class AppLocalizationsJa extends AppLocalizations {
   String get error_unexpectedError => '操作を完了できませんでした。';
 
   @override
+  String error_unknownProvider(Object provider) {
+    return 'Unknown provider: $provider';
+  }
+
+  @override
   String get error_secretsError =>
       '安全なストレージにアクセスできません。再試行してください。問題が続く場合はアプリを再起動し、転送ルールのパスワード/トークンを確認してください。';
 

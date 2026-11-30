@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SMS Telebot — עברית</string>
+    <string name="service_title">העברת הודעות</string>
+    <string name="service_text">פועל ברקע</string>
+    <string name="sms">SMS</string>
+    <string name="call">שיחה</string>
+    <string name="battery">סוללה</string>
+    <string name="low_battery">סוללה חלשה</string>
+    <string name="charger_connected">המטען מחובר</string>
+    <string name="charger_disconnected">המטען מנותק</string>
+    <string name="background_channel">שירות ברקע</string>
+    <string name="worker_channel">העברת הודעות של SMS Telebot</string>
+</resources>

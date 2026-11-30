@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import '../constants.dart';
+import '../l10n/generated/app_localizations.dart';
 import '../state.dart';
 import 'connections/registry.dart';
 
@@ -15,7 +16,7 @@ class RuleConnectionPage extends StatelessWidget {
 
     final builder = connectionProviders[provider];
     if (builder == null) {
-      return Center(child: Text('Unknown provider: $provider'));
+      return Center(child: Text(AppLocalizations.of(context)!.error_unknownProvider(provider)));
     }
 
     return builder();

@@ -8,6 +8,7 @@ import '../styles.dart';
 import '../state.dart';
 import '../service.dart';
 import '../widgets/action_button.dart';
+import '../widgets/yosef_credit.dart';
 import 'pushed_apps_page.dart';
 
 enum _FormatMenuAction { paste, preview, reset }
@@ -20,7 +21,7 @@ class SettingsPage extends StatefulWidget {
 }
 
 class _SettingsPageState extends State<SettingsPage> with WidgetsBindingObserver {
-  static const EdgeInsets _switchTilePadding = EdgeInsets.fromLTRB(13, 0, 10, 1);
+  static const EdgeInsetsDirectional _switchTilePadding = EdgeInsetsDirectional.fromSTEB(13, 0, 10, 1);
   static const TextStyle _switchStyle = TextStyle(height: 1.2);
 
   late TextEditingController _deviceLabelController;
@@ -207,7 +208,7 @@ class _SettingsPageState extends State<SettingsPage> with WidgetsBindingObserver
                     ),
                   ),
                   Align(
-                    alignment: Alignment.centerRight,
+                    alignment: AlignmentDirectional.centerEnd,
                     child: TextButton(
                       onPressed: () => Navigator.pop(context),
                       child: Text(l10n.action_close),
@@ -260,7 +261,7 @@ class _SettingsPageState extends State<SettingsPage> with WidgetsBindingObserver
         padding: const EdgeInsets.fromLTRB(20, 16, 20, 0),
         children: [
           Padding(
-            padding: const EdgeInsets.only(left: 2, bottom: 8),
+            padding: const EdgeInsetsDirectional.only(start: 2, bottom: 8),
             child: Text(
               l10n.settings_forwardEvents,
               style: theme.textTheme.titleSmall?.copyWith(
@@ -392,7 +393,7 @@ class _SettingsPageState extends State<SettingsPage> with WidgetsBindingObserver
                 ),
                 const Divider(height: 1),
                 Padding(
-                  padding: const EdgeInsets.fromLTRB(14, 10, 16, 10),
+                  padding: const EdgeInsetsDirectional.fromSTEB(14, 10, 16, 10),
                   child: SizedBox(
                     child: Row(
                       children: [
@@ -465,6 +466,11 @@ class _SettingsPageState extends State<SettingsPage> with WidgetsBindingObserver
             ),
             onChanged: (value) => _onSettingChanged(),
           ),
+          const SizedBox(height: 16),
+          const YosefCredit(),
+          const SizedBox(height: 8),
+          const SetupGuideButton(),
+          const SizedBox(height: 12),
         ],
       ),
 

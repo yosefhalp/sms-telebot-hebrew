@@ -240,6 +240,7 @@ class _SmtpServerConnectionState extends State<SmtpServerConnection> {
         children: [
           TextField(
             controller: _hostController,
+            textDirection: TextDirection.ltr,
             keyboardType: TextInputType.url,
             decoration: CustomStyle.compactInput(
               labelText: l10n.smtp_host,
@@ -285,6 +286,7 @@ class _SmtpServerConnectionState extends State<SmtpServerConnection> {
           const SizedBox(height: 16),
           TextField(
             controller: _portController,
+            textDirection: TextDirection.ltr,
             keyboardType: TextInputType.number,
             inputFormatters: [FilteringTextInputFormatter.digitsOnly],
             decoration: CustomStyle.compactInput(
@@ -296,7 +298,7 @@ class _SmtpServerConnectionState extends State<SmtpServerConnection> {
             contentPadding: EdgeInsets.zero,
             title: FittedBox(
               fit: BoxFit.scaleDown,
-              alignment: Alignment.centerLeft,
+              alignment: AlignmentDirectional.centerStart,
               child: Text(
                 l10n.smtp_insecureTls,
                 maxLines: 1,
@@ -317,6 +319,7 @@ class _SmtpServerConnectionState extends State<SmtpServerConnection> {
           const SizedBox(height: 16),
           TextField(
             controller: _loginController,
+            textDirection: TextDirection.ltr,
             keyboardType: TextInputType.text,
             decoration: CustomStyle.compactInput(
               labelText: l10n.smtp_login,
@@ -327,6 +330,7 @@ class _SmtpServerConnectionState extends State<SmtpServerConnection> {
           const SizedBox(height: 16),
           TextField(
             controller: _passwordController,
+            textDirection: TextDirection.ltr,
             obscureText: !_isPasswordVisible,
             decoration: CustomStyle.compactInput(
               labelText: l10n.smtp_password,
@@ -344,6 +348,7 @@ class _SmtpServerConnectionState extends State<SmtpServerConnection> {
           const SizedBox(height: 16),
           TextField(
             controller: _fromEmailController,
+            textDirection: TextDirection.ltr,
             keyboardType: TextInputType.emailAddress,
             decoration: CustomStyle.compactInput(
               labelText: l10n.smtp_fromEmail,
@@ -355,6 +360,7 @@ class _SmtpServerConnectionState extends State<SmtpServerConnection> {
           const SizedBox(height: 16),
           TextField(
             controller: _toEmailController,
+            textDirection: TextDirection.ltr,
             keyboardType: TextInputType.emailAddress,
             decoration: CustomStyle.compactInput(
               labelText: l10n.smtp_toEmail,
