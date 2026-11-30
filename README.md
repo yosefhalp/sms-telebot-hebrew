@@ -6,7 +6,7 @@
 
 ## הורדה והתקנה
 
-**גרסה זמינה: 0.8.4-he.3** (קוד גרסה 36). [הורדת ה־APK החתום וחבילת המקור מ־Gofile](https://gofile.io/d/0bL3htML).
+**גרסה זמינה: 0.8.4-he.3** (קוד גרסה 36). [הורדה ישירה של ה־APK החתום](https://github.com/yosefhalp/sms-telebot-hebrew/releases/download/v0.8.4-he.3/SMS-Telebot-Hebrew-0.8.4-he.3.apk) · [עמוד הגרסה וקוד המקור](https://github.com/yosefhalp/sms-telebot-hebrew/releases/tag/v0.8.4-he.3).
 
 1. פתחו את קישור ההורדה בטלפון Android ובחרו ב־`SMS-Telebot-Hebrew-0.8.4-he.3.apk`.
 2. פתחו את הקובץ שהורדתם. אם Android מבקש לאפשר התקנה מהדפדפן או ממנהל הקבצים, בדקו שמדובר בקובץ ובמקור הנכונים ופעלו לפי מסך המערכת.
